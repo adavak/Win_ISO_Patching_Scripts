@@ -1,8 +1,8 @@
 ﻿<metalink xmlns="urn:ietf:params:xml:ns:metalink"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
-	<file name="windows10.0-kb5127683-arm64-ndp48_f2005811a842f30f66a5382873dff5db73a5f4a4.msu">
+	<file name="windows10.0-kb5137288-arm64-ndp48_114f0efdb315939e634436ad68d477ae7c325d1b.msu">
 		<language>neutral</language>
-		<hash type="sha-1">f2005811a842f30f66a5382873dff5db73a5f4a4</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/10/windows10.0-kb5127683-arm64-ndp48_f2005811a842f30f66a5382873dff5db73a5f4a4.msu</url>
+		<hash type="sha-1">114f0efdb315939e634436ad68d477ae7c325d1b</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137288-arm64-ndp48_114f0efdb315939e634436ad68d477ae7c325d1b.msu</url>
 	</file>
 </metalink>
