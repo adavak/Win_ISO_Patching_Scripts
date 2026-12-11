@@ -8,10 +8,6 @@
 		<hash type="sha-1">5ecf102bdf17eec3274e11ce86b03f353c1851f7</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0d42eb8b-ae3a-449f-99c6-17c445b09288/public/windows11.0-kb5121794-arm64_5ecf102bdf17eec3274e11ce86b03f353c1851f7.msu</url>
 	</file>
-	<file name="windows11.0-kb5135566-arm64_88b4f680c6641ff1278221e19d1e942d3f2a0554.msu">
-		<hash type="sha-1">88b4f680c6641ff1278221e19d1e942d3f2a0554</hash>
-		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/356af7cc-612a-446c-ac8a-2f5c736eda13/public/windows11.0-kb5135566-arm64_88b4f680c6641ff1278221e19d1e942d3f2a0554.msu</url>
-	</file>
 	<file name="windows11.0-kb5135568-arm64_dfafa09afb2c28b1044977eb5989e6e3678fc80f.cab">
 		<hash type="sha-1">dfafa09afb2c28b1044977eb5989e6e3678fc80f</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8eea37f0-f71c-42f8-860b-b89411ed4fae/public/windows11.0-kb5135568-arm64_dfafa09afb2c28b1044977eb5989e6e3678fc80f.cab</url>
@@ -23,5 +19,9 @@
 	<file name="windows11.0-kb5137299-arm64-ndp481_393b40fa7f421744e436747fb40051350a058eb9.msu">
 		<hash type="sha-1">393b40fa7f421744e436747fb40051350a058eb9</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/a1a03745-346a-44b9-b2c6-40b0eff07c0b/public/windows11.0-kb5137299-arm64-ndp481_393b40fa7f421744e436747fb40051350a058eb9.msu</url>
+	</file>
+	<file name="windows11.0-kb5143579-arm64_0ddd82dba09d3e963d76315afbc8394c548b6023.msu">
+		<hash type="sha-1">0ddd82dba09d3e963d76315afbc8394c548b6023</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d95c6911-a65a-459c-8fea-464ca2865c12/public/windows11.0-kb5143579-arm64_0ddd82dba09d3e963d76315afbc8394c548b6023.msu</url>
 	</file>
 </metalink>

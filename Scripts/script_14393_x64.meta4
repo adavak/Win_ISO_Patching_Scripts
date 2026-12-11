@@ -16,8 +16,8 @@
 		<hash type="sha-1">529aec679b17be4528a4c567a4fee9e1ea082786</hash>
 		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/crup/2026/12/windows10.0-kb5134646-x64_529aec679b17be4528a4c567a4fee9e1ea082786.cab</url>
 	</file>
-	<file name="windows10.0-kb5134786-x64_1498fc079b1f3c70dc69653c435792a33b606c28.msu">
-		<hash type="sha-1">1498fc079b1f3c70dc69653c435792a33b606c28</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5134786-x64_1498fc079b1f3c70dc69653c435792a33b606c28.msu</url>
+	<file name="windows10.0-kb5143581-x64_a44a2f58c9a7b0d1d7a623987553c969d24fec47.msu">
+		<hash type="sha-1">a44a2f58c9a7b0d1d7a623987553c969d24fec47</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143581-x64_a44a2f58c9a7b0d1d7a623987553c969d24fec47.msu</url>
 	</file>
 </metalink>
