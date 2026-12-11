@@ -568,7 +568,11 @@ function Add-LcuBuild($Map, $Kb, $Url) {
         Expand-Pack $msu (Join-Path $tmp "msu")
         Remove-Item $msu -Force -ErrorAction SilentlyContinue
         $msuDir = Join-Path $tmp "msu"
-        $cab = Get-ChildItem $msuDir -Filter *.cab -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
+        # The msu also carries WSUSSCAN/SSU cabs; only the cab named after the KB holds the
+        # Package_for_RollupFix manifest. Fall back to the largest cab when the name does not match.
+        $cabs = @(Get-ChildItem $msuDir -Filter *.cab -Recurse -ErrorAction SilentlyContinue)
+        $cab = $cabs | Where-Object { $_.Name -match "kb$Kb" } | Sort-Object Length -Descending | Select-Object -First 1
+        if (-not $cab) { $cab = $cabs | Sort-Object Length -Descending | Select-Object -First 1 }
         if (-not $cab) { Write-Host "  [BUILD] KB$Kb : no cab inside the msu" -ForegroundColor Yellow; return }
         $out = Join-Path $tmp "mum"
         Expand-Pack $cab.FullName $out "*.mum"
