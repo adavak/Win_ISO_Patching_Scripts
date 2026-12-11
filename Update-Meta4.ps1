@@ -51,7 +51,7 @@ function Retry-WebRequest {
     while ($retry -lt $delays.Count) {
         if ($delays[$retry] -gt 0) { Start-Sleep -Seconds $delays[$retry] }
         try {
-            $params = @{ UseBasicParsing = $true; TimeoutSec = $TimeoutSec }
+            $params = @{ UseBasicParsing = $true; TimeoutSec = $TimeoutSec; DisableKeepAlive = $true }  # fresh connection per attempt: the catalog pins translations to a connection
             if ($Body) { $params['Method'] = 'Post'; $params['Body'] = $Body; $params['ContentType'] = $ContentType }
             return Invoke-WebRequest $Url @params
         } catch {
