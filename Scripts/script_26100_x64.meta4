@@ -20,8 +20,8 @@
 		<hash type="sha-1">39076c826f79cf5f914c7765254f17ee244de294</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/51f1bd05-8077-4c13-910d-ec8425783132/public/windows11.0-kb5137299-x64-ndp481_39076c826f79cf5f914c7765254f17ee244de294.msu</url>
 	</file>
-	<file name="windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu">
-		<hash type="sha-1">16114f4c9d6d0654c57d06cad1034f866d0f7c0a</hash>
-		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/33d79952-6bc7-40f8-b182-f3559b9f3718/public/windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu</url>
+	<file name="windows11.0-kb5143899-x64_d866c29a70d6675bcaee067dc5e21d20e05c889e.msu">
+		<hash type="sha-1">d866c29a70d6675bcaee067dc5e21d20e05c889e</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/da67900d-d3c9-4a66-8b3d-bc279dfed2ac/public/windows11.0-kb5143899-x64_d866c29a70d6675bcaee067dc5e21d20e05c889e.msu</url>
 	</file>
 </metalink>
